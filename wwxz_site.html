@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WWXZ Community</title>
+
+  <!-- Security headers (as meta — prefer configuring these on the server for robust protection) -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https:; img-src https: data:; style-src 'self' 'unsafe-inline' https:; font-src 'self' https: data:; connect-src 'self' https:; frame-ancestors 'none'; base-uri 'self';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta http-equiv="X-Frame-Options" content="DENY" />
+  <meta name="referrer" content="no-referrer" />
+
+  <style>
+    /* Layout & theme */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #000;
+      color: #fff;
+      text-align: center;
+      border: 6px solid; border-image: linear-gradient(45deg, #6a00ff, #9f00ff, #00c3ff) 1;
+      border-radius: 18px;
+      animation: pageGlow 5s linear infinite;
+    }
+    .header {
+      padding: 40px 0;
+      background: url('https://i.imgur.com/wK4iY7M.jpeg') center/cover no-repeat;
+      backdrop-filter: blur(5px);
+    }
+    .profile-img {
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid transparent;
+      background: linear-gradient(45deg, #6a00ff, #00c3ff, #6a00ff) border-box;
+      box-shadow: 0 0 20px #6a00ff, 0 0 30px #00c3ff;
+      transition: transform .3s ease;
+    }
+    .profile-img:hover { transform: scale(1.07); }
+
+    h1 { font-size: 48px; margin: 20px 0; color: #b682ff; text-shadow: 0 0 15px #a200ff; }
+
+    .links img { width: 55px; margin: 10px; cursor: pointer; transition: transform .3s ease; }
+    .links img:hover { transform: scale(1.15); }
+
+    .nav button {
+      padding: 12px 28px; margin: 6px; border: none; border-radius: 12px;
+      background: linear-gradient(45deg, #6a00ff, #00c3ff); color: #fff; cursor: pointer; font-size: 17px;
+      box-shadow: 0 0 12px #6a00ff; transition: transform .3s ease, box-shadow .3s ease;
+    }
+    .nav button:hover { transform: scale(1.1); box-shadow: 0 0 20px #00c3ff; }
+
+    .section-title { font-size: 38px; margin-top: 40px; color: #9f81ff; text-shadow: 0 0 10px #5200ff; }
+
+    .cards { display: flex; justify-content: center; flex-wrap: wrap; margin-top: 20px; padding-bottom: 50px; }
+
+    .card {
+      display: block; /* make anchors block-level when used */
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 20px; margin: 15px; padding: 15px; width: 260px;
+      border: 3px solid transparent;
+      background: linear-gradient(#111, #111) padding-box, linear-gradient(45deg, #6a00ff, #00c3ff) border-box;
+      box-shadow: 0 0 18px #6a00ff44; transition: transform .3s ease, box-shadow .3s ease;
+      text-decoration: none; color: inherit;
+    }
+    .card:hover { transform: scale(1.05); box-shadow: 0 0 25px #00c3ff88; }
+
+    .card img { width: 100%; border-radius: 12px; display: block; }
+    .card-name { margin-top: 12px; font-size: 20px; color: #b682ff; text-shadow: 0 0 8px #6a00ff; }
+
+    @keyframes pageGlow { 0% { box-shadow: 0 0 25px #6a00ff; } 50% { box-shadow: 0 0 35px #00c3ff; } 100% { box-shadow: 0 0 25px #6a00ff; } }
+    @keyframes floatBtn { 0% { transform: translateY(0); } 50% { transform: translateY(-8px); } 100% { transform: translateY(0); } }
+
+    /* small responsive tweak */
+    @media (max-width: 720px) {
+      .cards { padding: 20px; }
+      .card { width: calc(100% - 40px); max-width: 440px; }
+      h1 { font-size: 34px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="https://i.imgur.com/wK4iY7M.jpeg" class="profile-img" alt="WWXZ" referrerpolicy="no-referrer" crossorigin="anonymous" />
+    <h1>WWXZ Community</h1>
+
+    <div class="links">
+      <a href="https://discord.gg/Q6f3uMnR" target="_blank" rel="noopener noreferrer"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="Discord" referrerpolicy="no-referrer" crossorigin="anonymous" /></a>
+      <a href="https://www.youtube.com/@wwxzoficial" target="_blank" rel="noopener noreferrer"><img src="https://cdn-icons-png.flaticon.com/512/3670/3670157.png" alt="YouTube" referrerpolicy="no-referrer" crossorigin="anonymous" /></a>
+    </div>
+
+    <div class="nav">
+      <button type="button">Executores</button>
+    </div>
+  </div>
+
+  <h2 class="section-title">EXECUTORES</h2>
+  <div class="cards">
+    <a href="https://deltaexploits.gg/" target="_blank" rel="noopener noreferrer" class="card"><img src="https://i.imgur.com/ayUxVOR.png" alt="Delta" referrerpolicy="no-referrer" crossorigin="anonymous" /><p class='card-name'>Delta</p></a>
+
+    <a href="https://wearedevs.net/d/Ronix" target="_blank" rel="noopener noreferrer" class="card"><img src="https://i.imgur.com/nNdzDTU.png" alt="Ronix" referrerpolicy="no-referrer" crossorigin="anonymous" /><p class='card-name'>Ronix</p></a>
+
+    <a href="https://wearedevs.net/d/Krnl" target="_blank" rel="noopener noreferrer" class="card"><img src="https://i.imgur.com/7jiVAQJ.png" alt="KRNL" referrerpolicy="no-referrer" crossorigin="anonymous" /><p class='card-name'>KRNL</p></a>
+
+    <a href="https://wearedevs.net/d/Solara" target="_blank" rel="noopener noreferrer" class="card"><img src="https://i.imgur.com/NxiHjMb.png" alt="Solara" referrerpolicy="no-referrer" crossorigin="anonymous" /><p class='card-name'>Solara</p></a>
+
+    <a href="https://wearedevs.net/d/Fluxus%20Z" target="_blank" rel="noopener noreferrer" class="card"><img src="https://i.imgur.com/oQzRUxk.png" alt="Fluxus" referrerpolicy="no-referrer" crossorigin="anonymous" /><p class='card-name'>Fluxus</p></a>
+  </div>
+
+  <h2 class="section-title">SCRIPTS</h2>
+  <div class="cards">
+    <div class="card"><img src="https://i.imgur.com/uvhpowN.png" alt="JL Hub" referrerpolicy="no-referrer" crossorigin="anonymous" /><p class='card-name'>JL Hub</p></div>
+  </div>
+
+  <div style="margin-top:40px; padding-bottom:40px;">
+    <button aria-disabled="true" style="padding:14px 30px; border:none; border-radius:15px; background:linear-gradient(45deg,#6a00ff,#00c3ff); color:#fff; font-size:20px; cursor:default; animation:floatBtn 3s ease-in-out infinite; box-shadow:0 0 15px #6a00ff88;">
+      Mais executores em breve
+    </button>
+  </div>
+</body>
+</html>
